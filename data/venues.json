@@ -1,6 +1,6 @@
 {
   "https://alexandercoppock.com/coppock_etal_2026.pdf": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-10",
     "name": null
   },
   "https://argus-cmvc.sfo2.digitaloceanspaces.com/noticia/2026-07-21/Dissertacao_Andressa_Final_Repositorio.pdf": {
@@ -105,10 +105,20 @@
     "checked_at": "2026-12-04",
     "name": null
   },
+  "https://onlinelibrary.wiley.com/doi/abs/10.1111/jcms.70193": {
+    "checked_at": "2026-12-10",
+    "name": "JCMS: Journal of Common Market Studies",
+    "source": "https://api.crossref.org/works/10.1111/jcms.70193"
+  },
   "https://osf.io/preprints/socarxiv/25u4a": {
     "checked_at": "2026-12-07",
     "name": null,
     "source": "https://osf.io/preprints/socarxiv/25u4a"
+  },
+  "https://osf.io/preprints/socarxiv/j82q5": {
+    "checked_at": "2026-12-10",
+    "name": null,
+    "source": "https://osf.io/preprints/socarxiv/j82q5"
   },
   "https://osf.io/preprints/socarxiv/nzgyr": {
     "checked_at": "2026-12-04",
