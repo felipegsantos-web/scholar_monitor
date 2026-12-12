@@ -55,6 +55,11 @@
     "name": null,
     "source": "https://idus.us.es/server/api/core/bitstreams/18435d6c-c1ad-4de7-86c5-267cb859a008/content"
   },
+  "https://is.muni.cz/th/l56ct": {
+    "checked_at": "2026-12-12",
+    "name": null,
+    "source": "https://is.muni.cz/th/l56ct"
+  },
   "https://jisss.org/index.php/pub/article/view/30": {
     "checked_at": "2026-12-06",
     "name": "Uluslararası Öğrenciler ve Sosyal Bilimler Dergisi",
@@ -138,6 +143,11 @@
     "checked_at": "2026-12-11",
     "name": null,
     "source": "https://ricerca.sns.it/handle/11384/159265"
+  },
+  "https://www.nature.com/articles/s41599-026-09807-z": {
+    "checked_at": "2026-12-12",
+    "name": "Humanities and Social Sciences Communications",
+    "source": "https://www.nature.com/articles/s41599-026-09807-z"
   },
   "https://www.tandfonline.com/doi/abs/10.1080/08038740.2026.2769124": {
     "checked_at": "2026-12-06",
