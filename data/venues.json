@@ -56,7 +56,7 @@
     "source": "https://idus.us.es/server/api/core/bitstreams/18435d6c-c1ad-4de7-86c5-267cb859a008/content"
   },
   "https://is.muni.cz/th/l56ct": {
-    "checked_at": "2026-12-12",
+    "checked_at": "2026-12-19",
     "name": null,
     "source": "https://is.muni.cz/th/l56ct"
   },
@@ -85,6 +85,12 @@
     "error": "HTTPError",
     "name": null,
     "source": "https://library.oapen.org/handle/20.500.12657/113222"
+  },
+  "https://library.oapen.org/handle/20.500.12657/119334": {
+    "checked_at": "2026-12-19",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://library.oapen.org/handle/20.500.12657/119334"
   },
   "https://link.springer.com/article/10.1007/s11229-026-05497-x": {
     "checked_at": "2026-10-31",
