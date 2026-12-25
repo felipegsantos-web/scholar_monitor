@@ -614,6 +614,15 @@
       "h_index_recent": 11,
       "i10_index": 12,
       "i10_index_recent": 11
+    },
+    {
+      "date": "2026-12-25",
+      "citations": 466,
+      "citations_recent": 425,
+      "h_index": 11,
+      "h_index_recent": 11,
+      "i10_index": 12,
+      "i10_index_recent": 11
     }
   ],
   "citations_per_year": {
@@ -623,7 +632,7 @@
     "2022": 34,
     "2023": 45,
     "2024": 85,
-    "2025": 104,
-    "2026": 124
+    "2025": 105,
+    "2026": 123
   }
 }
